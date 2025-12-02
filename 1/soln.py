@@ -5,7 +5,7 @@ res = 0
 with open("input.txt", "r") as f:
     for line in f:
         line = line.strip()
-        print(line[:])
+        # print(line[:])
         dir = line[0]
         num = int(line[1:])
         if dir == "R":
@@ -21,7 +21,7 @@ res = 0
 with open("input.txt", "r") as f:
     for line in f:
         line = line.strip()
-        print(line[:])
+        # print(line[:])
         dir = line[0]
         num = int(line[1:])
         if dir == "R":
